@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SarthakSeSikho | Job Portal & Complete Interview Prep</title>
+  <meta name="description" content="SarthakSeSikho - Premier Job Portal & Tech Interview Preparation platform for DSA, Aptitude, HR interviews, and company hiring processes.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="logo-container" onclick="location.reload()">
+      <div class="logo-icon">S</div>
+      <div>
+        <div class="logo-text">SarthakSeSikho</div>
+      </div>
+      <span class="logo-badge">Job & Prep Portal</span>
+    </div>
+
+    <nav class="nav-links">
+      <button class="nav-btn active" data-view="dashboard">🏠 Home</button>
+      <button class="nav-btn" data-view="jobs">💼 Job Portal</button>
+      <button class="nav-btn" data-view="dsa">⚡ Dedicated DSA</button>
+      <button class="nav-btn" data-view="aptitude">🎯 Aptitude & HR</button>
+      <button class="nav-btn" data-view="companies">🏢 Companies Hiring</button>
+    </nav>
+
+    <div class="header-actions">
+      <div class="streak-badge">🔥 5 Day Streak</div>
+      <button class="theme-toggle-btn" id="themeToggle" title="Toggle Light/Dark Theme">🌙</button>
+    </div>
+  </header>
+
+  <!-- Main Application Container -->
+  <main class="main-container">
+
+    <!-- DASHBOARD VIEW -->
+    <section id="dashboardView" class="view-section active">
+      <div class="hero-banner">
+        <h1 class="hero-title">Master Tech Interviews & Get Hired with <span>SarthakSeSikho</span></h1>
+        <p class="hero-subtitle">Your all-in-one platform for real-time active tech job listings, structured Data Structures & Algorithms (DSA), quantitative aptitude quizzes, and top company hiring process breakdowns.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+          <button class="btn-primary" style="padding: 0.75rem 1.5rem; font-size: 1rem;" onclick="document.querySelector('[data-view=\'jobs\']').click()">Explore Active Jobs</button>
+          <button class="btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 1rem;" onclick="document.querySelector('[data-view=\'dsa\']').click()">Start DSA Prep</button>
+        </div>
+
+        <!-- Featured Top Companies Direct Apply Section -->
+        <div style="background: var(--card-bg); border: 1px solid var(--card-border); padding: 1.5rem; border-radius: var(--radius-md); max-width: 800px; margin: 0 auto 2rem auto;">
+          <h3 style="font-size: 1.2rem; margin-bottom: 1rem; text-align: center;">🔥 Top Companies Hiring Directly</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+            <!-- Amazon Quick Apply Card -->
+            <div style="background: var(--bg-tertiary); padding: 1rem; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--card-border);">
+              <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 40px; height: 40px; background: #ff9900; color: black; font-weight: 800; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;">a</div>
+                <div style="text-align: left;">
+                  <div style="font-weight: 700; font-size: 0.95rem;">Amazon Careers</div>
+                  <div style="font-size: 0.75rem; color: var(--text-secondary);">SDE-1 & Internships</div>
+                </div>
+              </div>
+              <button class="btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.8rem; background: #ff9900; color: black;" onclick="openJobModal(4)">Apply Amazon</button>
+            </div>
+
+            <!-- Flipkart Quick Apply Card -->
+            <div style="background: var(--bg-tertiary); padding: 1rem; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--card-border);">
+              <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 40px; height: 40px; background: #2874f0; color: white; font-weight: 800; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;">F</div>
+                <div style="text-align: left;">
+                  <div style="font-weight: 700; font-size: 0.95rem;">Flipkart Careers</div>
+                  <div style="font-size: 0.75rem; color: var(--text-secondary);">Data & Software Engineer</div>
+                </div>
+              </div>
+              <button class="btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.8rem; background: #2874f0;" onclick="openJobModal(5)">Apply Flipkart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Active Job Openings</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">150+</div>
+            <div class="stat-label">Curated DSA Problems</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">50+</div>
+            <div class="stat-label">Company Hiring Guides</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Free Career Access</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOB PORTAL VIEW -->
+    <section id="jobsView" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">💼 Active Job Opportunities</h2>
+          <p class="section-desc">Apply directly to curated engineering, frontend, backend, and fresher job openings.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="text" id="jobSearchInput" class="search-input" placeholder="Search by role, company, or keyword (e.g. SDE, React, Amazon)...">
+        <select id="jobTypeFilter" class="select-input">
+          <option value="All">All Job Types</option>
+          <option value="Full-Time">Full-Time</option>
+          <option value="Internship">Internship</option>
+        </select>
+      </div>
+
+      <div class="jobs-grid" id="jobsGrid">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- DEDICATED DSA PREP VIEW -->
+    <section id="dsaView" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">⚡ Dedicated DSA Preparation</h2>
+          <p class="section-desc">Topic-wise problem solving with multi-language code solutions (C++, Python, JS).</p>
+        </div>
+      </div>
+
+      <div class="dsa-layout">
+        <div class="dsa-list-card">
+          <h3 style="font-size: 1.1rem; margin-bottom: 1rem;">Problem Sheet</h3>
+          <div id="dsaList">
+            <!-- Injected dynamically via JS -->
+          </div>
+        </div>
+
+        <div class="dsa-viewer-card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <div>
+              <h3 id="dsaTitle" style="font-size: 1.25rem;">Select a problem</h3>
+              <div id="dsaCategory" style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.2rem;"></div>
+            </div>
+            <div style="display: flex; gap: 0.3rem;">
+              <button class="btn-primary lang-tab" onclick="setDsaLang('codeCpp')">C++</button>
+              <button class="btn-secondary lang-tab" onclick="setDsaLang('codePy')">Python</button>
+              <button class="btn-secondary lang-tab" onclick="setDsaLang('codeJs')">JS</button>
+            </div>
+          </div>
+
+          <div>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.4rem;">Problem Statement:</h4>
+            <p id="dsaStatement" style="font-size: 0.9rem; color: var(--text-secondary);"></p>
+          </div>
+
+          <div>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.4rem;">Example:</h4>
+            <div id="dsaExample" class="code-container" style="background: var(--bg-tertiary); color: var(--text-primary); border-color: var(--card-border);"></div>
+          </div>
+
+          <div>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.4rem;">Optimal Solution Code:</h4>
+            <div id="dsaCodeDisplay" class="code-container"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APTITUDE & HR PREP VIEW -->
+    <section id="aptitudeView" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🎯 Aptitude & HR Interview Prep</h2>
+          <p class="section-desc">Practice quantitative aptitude, logical reasoning, and master HR STAR methodology answers.</p>
+        </div>
+      </div>
+
+      <div class="prep-grid" id="prepGrid">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- COMPANIES HIRING PROCESS VIEW -->
+    <section id="companiesView" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🏢 Company Hiring Process Breakdown</h2>
+          <p class="section-desc">Understand exact selection rounds, assessment structure, and pro-tips for top tech companies.</p>
+        </div>
+      </div>
+
+      <div class="companies-grid" id="companiesGrid">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Job Application Modal -->
+  <div class="modal-overlay" id="jobModal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeJobModal()">&times;</button>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with ❤️ for learners & job seekers on <strong>SarthakSeSikho</strong></p>
+    <p style="font-size: 0.8rem; margin-top: 0.5rem; color: var(--text-muted);">© 2026 SarthakSeSikho. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
